@@ -40,7 +40,7 @@ jobs:
         env:
           # configure cibuildwheel to build native archs ('auto'), and some emulated ones
           CIBW_PLATFORM: ${{ matrix.os }}
-          CIBW_ARCHS_LINUX: auto aarch64 ppc64le
+          CIBW_ARCHS_LINUX: auto aarch64 ppc64le riscv64
           CIBW_ARCHS_MACOS: x86_64 arm64 universal2
           CIBW_ARCHS_IOS: arm64_iphoneos arm64_iphonesimulator x86_64_iphonesimulator
           CIBW_ARCHS_ANDROID: x86_64 arm64_v8a
